@@ -1,0 +1,28 @@
+h1 { 
+    color: #ffaa00;
+    background: #333333;
+    text-align: center;
+    border-bottom: #ffaa00 5px solid;
+    padding: 48px;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+H2 { font-family: Arial, Helvetica, sans-serif;
+
+}
+P{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #ed0202;
+}
+h4 {
+    color: #ffaa00;
+    background: #333333;
+    padding: 28px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+} a {
+    color: #ffaa00;
+}
+
+
